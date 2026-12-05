@@ -1,0 +1,61 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "kubo-forms/file",
+  "version": "0.10.3",
+  "title": "File upload",
+  "category": "kubo-forms",
+  "icon": "upload",
+  "description": "A file the visitor attaches: a CV, a photo, a document. Checked by its content and downloadable only from the admin.",
+  "keywords": [
+    "upload",
+    "file",
+    "attachment",
+    "cv"
+  ],
+  "textdomain": "kubo-forms",
+  "attributes": {
+    "label": {
+      "type": "string",
+      "default": ""
+    },
+    "fieldName": {
+      "type": "string",
+      "default": ""
+    },
+    "required": {
+      "type": "boolean",
+      "default": false
+    },
+    "help": {
+      "type": "string",
+      "default": ""
+    },
+    "fileTypes": {
+      "type": "array",
+      "default": [
+        "documents",
+        "images"
+      ]
+    },
+    "maxSize": {
+      "type": "number",
+      "default": 5
+    },
+    "conditions": {
+      "type": "object",
+      "default": {
+        "match": "all",
+        "rules": []
+      }
+    }
+  },
+  "supports": {
+    "html": false,
+    "reusable": false,
+    "lock": true
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php",
+  "style": "kubo-forms"
+}

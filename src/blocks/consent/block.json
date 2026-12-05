@@ -1,0 +1,44 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kubo-forms/consent",
+	"version": "0.10.3",
+	"title": "Acceptance checkbox",
+	"category": "kubo-forms",
+	"icon": "yes-alt",
+	"description": "A checkbox to accept the privacy policy or terms. Never pre-ticked.",
+	"textdomain": "kubo-forms",
+	"attributes": {
+		"label": {
+			"type": "string",
+			"default": ""
+		},
+		"fieldName": {
+			"type": "string",
+			"default": ""
+		},
+		"required": {
+			"type": "boolean",
+			"default": true
+		},
+		"help": {
+			"type": "string",
+			"default": ""
+		},
+		"conditions": {
+			"type": "object",
+			"default": {
+				"match": "all",
+				"rules": []
+			}
+		}
+	},
+	"supports": {
+		"html": false,
+		"reusable": false,
+		"lock": true
+	},
+	"editorScript": "file:./index.js",
+	"render": "file:./render.php",
+	"style": "kubo-forms"
+}

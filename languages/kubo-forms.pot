@@ -1,0 +1,3499 @@
+# Copyright (C) 2026 Kubo
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Kubo Forms 0.10.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/kubo-forms\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: kubo-forms\n"
+
+#. Plugin Name of the plugin
+#: kubo-forms.php
+#: includes/admin/class-kubo-forms-admin-ui.php:92
+#: includes/class-kubo-forms-forms.php:34
+#: includes/class-kubo-forms-plugin.php:170
+#: includes/class-kubo-forms-templates.php:687
+msgid "Kubo Forms"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: kubo-forms.php
+msgid "https://kuboforms.com"
+msgstr ""
+
+#. Description of the plugin
+#: kubo-forms.php
+msgid "Forms for WordPress that keep every submission, with spam protection that needs no Google CAPTCHA and native connections to Kubo CRM, Kubo Mail and Kubo Analytics."
+msgstr ""
+
+#. Author of the plugin
+#: kubo-forms.php
+msgid "Kubo"
+msgstr ""
+
+#. Author URI of the plugin
+#: kubo-forms.php
+msgid "https://kubocrm.com"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin-ui.php:77
+#: includes/admin/class-kubo-forms-home-page.php:71
+#: includes/admin/class-kubo-forms-home-page.php:98
+msgid "Home"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin-ui.php:78
+#: includes/class-kubo-forms-forms.php:32
+#: includes/class-kubo-forms-forms.php:35
+msgid "Forms"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin-ui.php:79
+#: includes/admin/class-kubo-forms-admin.php:857
+#: includes/admin/class-kubo-forms-entries-page.php:49
+#: includes/admin/class-kubo-forms-entries-page.php:56
+#: includes/admin/class-kubo-forms-entries-page.php:346
+#: includes/admin/class-kubo-forms-entries-page.php:412
+msgid "Submissions"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin-ui.php:80
+#: includes/admin/class-kubo-forms-admin.php:42
+#: includes/admin/class-kubo-forms-admin.php:65
+#: includes/admin/class-kubo-forms-admin.php:810
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin-ui.php:89
+#: includes/class-kubo-forms-forms.php:38
+msgid "New form"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin-ui.php:154
+#: includes/admin/class-kubo-forms-entries-table.php:213
+#: includes/admin/class-kubo-forms-home-page.php:127
+#: includes/admin/class-kubo-forms-home-page.php:181
+#: includes/class-kubo-forms-export.php:116
+msgid "New"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin-ui.php:154
+#: includes/admin/class-kubo-forms-home-page.php:127
+msgid "Waiting to be read"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin-ui.php:155
+#: includes/admin/class-kubo-forms-home-page.php:126
+msgid "Last 30 days"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin-ui.php:155
+msgid "Submissions received"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin-ui.php:156
+msgid "Spam stopped"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin-ui.php:156
+msgid "In the last 30 days"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin-ui.php:157
+msgid "Emails that failed"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin-ui.php:157
+msgid "Check the submission to see why"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin-ui.php:181
+msgid "Every lead from your forms in one pipeline, with follow-ups and reminders, so none goes cold."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin-ui.php:188
+msgid "Newsletters for businesses. Your forms’ newsletter checkbox fills your list on its own, with double opt-in."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin-ui.php:194
+msgid "Cookieless analytics for WordPress: see which pages and campaigns bring the people who write to you."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin-ui.php:224
+msgid "More from Kubo"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin-ui.php:225
+msgid "Kubo Forms works on its own. These are the other Kubo tools it connects to."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin-ui.php:229
+msgid "Installed"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin-ui.php:229
+#: includes/admin/class-kubo-forms-admin.php:218
+#: includes/admin/class-kubo-forms-admin.php:611
+#: includes/admin/class-kubo-forms-home-page.php:251
+msgid "Connected"
+msgstr ""
+
+#. translators: %s: product name
+#: includes/admin/class-kubo-forms-admin-ui.php:234
+#, php-format
+msgid "Discover %s"
+msgstr ""
+
+#. translators: accessibility text
+#: includes/admin/class-kubo-forms-admin-ui.php:235
+#: includes/admin/class-kubo-forms-admin.php:464
+#: includes/admin/class-kubo-forms-admin.php:503
+#: includes/admin/class-kubo-forms-admin.php:582
+#: includes/admin/class-kubo-forms-home-page.php:324
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:41
+#: build/blocks/newsletter/index.js:1
+#: build/editor/index.js:2
+msgid "Kubo Forms settings"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:95
+msgid "One or more addresses, separated by commas. Empty: the site administration email. Each form can use its own in its settings."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:110
+msgid "Send newsletter sign-ups to Kubo Mail"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:111
+msgid "Off until you turn it on. When it is on and the Kubo Mail plugin is connected on this site, Kubo Forms hands that plugin the email and name of whoever ticks a form’s newsletter checkbox, the text they accepted, the page and the chosen list, and that plugin adds them to your Kubo Mail list after they confirm their email. Nothing else from the form is passed on."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:116
+msgid "Kubo Mail plugin connected · not sending"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:117
+msgid "Sign-ups are not handed to Kubo Mail until you tick the box above and save. Until then, the answer is saved with each submission and in the CSV."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:127
+#: build/blocks/newsletter/index.js:1
+msgid "Kubo Mail settings"
+msgstr ""
+
+#. translators: %s: Kubo Mail list name
+#: includes/admin/class-kubo-forms-admin.php:138
+#, php-format
+msgid "Connected. Whoever ticks a form’s newsletter checkbox joins your list “%s”, after confirming their email."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:139
+msgid "Connected. Whoever ticks a form’s newsletter checkbox joins your list, after confirming their email."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:143
+msgid "Each form can send its newsletter checkbox to another of your Kubo Mail lists: choose it in the checkbox’s settings, in the form editor."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:149
+msgid "Add the newsletter checkbox to a form, install and connect the Kubo Mail plugin and tick the box above: whoever ticks the checkbox will join your Kubo Mail list, with double opt-in and the proof of their consent. Without it, the answer is saved with each submission and in the CSV."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:151
+msgid "About Kubo Mail"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:161
+msgid "Submissions are saved in this site’s database. Each form deletes its own after the period chosen in its settings (12 months by default), and spam after 14 days."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:173
+msgid "Also delete all forms and submissions"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:174
+msgid "Off by default: deleting the plugin to reinstall it keeps your forms and the leads they received."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:191
+#: build/editor/index.js:2
+msgid "Send submissions to Kubo CRM"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:192
+msgid "Off until you turn it on. When it is on, each valid submission of the forms that do not stay out becomes a lead in Kubo CRM: through the Kubo CRM plugin if it is connected on this site, or else through the connection key below. Spam, files and the newsletter checkbox are not sent."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:197
+msgid "Not sending"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:198
+msgid "Kubo CRM is connected, but no submission is sent to it until you tick the box above and save."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:208
+msgid "The Kubo CRM plugin is installed but not connected. Connect it in its settings and Kubo Forms will send through it, with no key here. Until then, Kubo Forms uses its own connection below."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:210
+#: includes/admin/class-kubo-forms-admin.php:269
+msgid "Kubo CRM plugin settings"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:222
+msgid "With sending on, each valid submission becomes a lead in Kubo CRM, a moment after it is saved. Spam, files and the newsletter checkbox are not sent. Each form can stay out in its settings, in the editor."
+msgstr ""
+
+#. translators: 1: submissions waiting to be sent; 2: submissions that could not be sent
+#: includes/admin/class-kubo-forms-admin.php:229
+#, php-format
+msgid "Waiting to be sent: %1$d. Not sent: %2$d (open the submission to see why and retry)."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:239
+msgid "Disconnect Kubo CRM"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:245
+msgid "Send each submission to Kubo CRM as a lead: with follow-ups, reminders and the whole pipeline. Nothing is sent until you paste the connection key here and tick “Send submissions to Kubo CRM”."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:246
+msgid "Connection key"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:248
+msgid "In Kubo CRM: Integrations → Webhook (or WordPress). Paste the key (kbw_…) or the whole address. It is tested when you save."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:250
+msgid "About Kubo CRM"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:263
+msgid "Sent through the Kubo CRM plugin (connected)"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:264
+msgid "With sending on, each valid submission is handed to the Kubo CRM plugin, which sends it with its own connection and retries if Kubo CRM does not answer. There is no key to paste here. Spam, files and the newsletter checkbox are not sent. Each form can stay out in its settings, in the editor, or be switched off in the Kubo CRM plugin’s settings."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:267
+msgid "Kubo Forms is switched off in the Kubo CRM plugin’s settings: no submission goes to Kubo CRM."
+msgstr ""
+
+#. translators: %s: start of the connection key, such as kbw_AbCd…
+#: includes/admin/class-kubo-forms-admin.php:279
+#, php-format
+msgid "Kubo Forms still has its own connection key (%s), but it is not used while the Kubo CRM plugin is connected."
+msgstr ""
+
+#. translators: 1: submissions waiting to be sent; 2: submissions that could not be sent
+#: includes/admin/class-kubo-forms-admin.php:290
+#, php-format
+msgid "What was already waiting in its queue is still sent through it. Waiting to be sent: %1$d. Not sent: %2$d."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:300
+msgid "Remove Kubo Forms’ own connection key"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:313
+msgid "Count each submission as a conversion in Kubo Analytics"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:314
+msgid "Off until you turn it on. When it is on and the Kubo Analytics tracker is on the page, each submission accepted by the server sends the event “kubo_forms_submit” with the form’s name, never what was written, from the visitor’s browser through that tracker. Create a goal for that event in Kubo Analytics. Without the tracker, nothing happens."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:331
+#: includes/admin/class-kubo-forms-home-page.php:198
+msgid "Kubo Forms account"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:350
+#: includes/admin/class-kubo-forms-admin.php:652
+#: includes/admin/class-kubo-forms-home-page.php:215
+msgid "Waiting for confirmation"
+msgstr ""
+
+#. translators: %s: masked email address, such as a••@example.com
+#: includes/admin/class-kubo-forms-admin.php:354
+#, php-format
+msgid "We have sent a link to %s. Click it to connect the site."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:355
+msgid "We have sent you a link by email. Click it to connect the site."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:358
+msgid "Until then, notifications go out through WordPress as always. If the email does not arrive, look in the spam folder."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:362
+msgid "I have clicked it"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:363
+msgid "Cancel"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:378
+msgid "Send your form notifications through Kubo’s mail server, which is more reliable than the one many hosts provide. 100 a month are free, 5,000 with Pro; if they run out or something fails, they go out through WordPress as always."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:379
+msgid "What is sent to Kubo: your account email and this site’s address, now; and with each notification, its recipients, subject and text, which Kubo does not keep. Automatic replies to visitors always go out through WordPress."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:384
+msgid "Paid for Kubo Forms Pro? Pro goes with your Kubo Forms account: there is no license key to paste. Connect this site with the same email you paid with."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:385
+msgid "Connect this site"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:390
+msgid "Account email"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:392
+msgid "We will send a link here to confirm it. Notifications to this address go through Kubo Forms straight away."
+msgstr ""
+
+#. translators: 1: link to the terms, 2: link to the privacy policy
+#: includes/admin/class-kubo-forms-admin.php:401
+#, php-format
+msgid "By creating the account you accept the %1$s and the %2$s of Kubo Forms."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:402
+msgid "terms"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:403
+msgid "privacy policy"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:413
+msgid "Create account and connect this site"
+msgstr ""
+
+#. translators: %s: the Kubo Forms app, such as app.kuboforms.com
+#: includes/admin/class-kubo-forms-admin.php:426
+#: includes/admin/class-kubo-forms-home-page.php:233
+#: includes/class-kubo-forms-cuenta.php:504
+#, php-format
+msgid "Your Kubo Forms account is suspended. Your forms’ notifications go out through WordPress in the meantime. Sign in at %s to see why."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:449
+msgid "Kubo Forms app"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:451
+msgid "Your account also works in the Kubo Forms app, with your cloud forms and your plan. Create your password with a link we send to the account email."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:455
+msgid "Create your app password"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:462
+msgid "Sign in to the app"
+msgstr ""
+
+#. translators: 1: notifications sent this month; 2: notifications included each month
+#: includes/admin/class-kubo-forms-admin.php:483
+#, php-format
+msgid "%1$s of %2$s notifications this month"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:498
+msgid "This month’s notifications are used up"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:498
+msgid "Close to this month’s limit"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:499
+msgid "When they run out, notifications go out through WordPress as always: none are lost."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:501
+#: includes/admin/class-kubo-forms-admin.php:580
+#: includes/admin/class-kubo-forms-home-page.php:343
+msgid "Manage plan"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:501
+msgid "Upgrade to Pro (5,000 a month)"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:519
+msgid "Plan"
+msgstr ""
+
+#. translators: %s: date until which the Pro plan is paid
+#: includes/admin/class-kubo-forms-admin.php:523
+#, php-format
+msgid "Pro until %s"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:524
+#: includes/admin/class-kubo-forms-home-page.php:369
+msgid "Pro"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:527
+#: includes/admin/class-kubo-forms-home-page.php:368
+msgid "Free"
+msgstr ""
+
+#. translators: 1: forms in the cloud; 2: forms included in the plan
+#: includes/admin/class-kubo-forms-admin.php:538
+#: includes/admin/class-kubo-forms-home-page.php:269
+#, php-format
+msgid "Cloud forms: %1$s of %2$s"
+msgstr ""
+
+#. translators: 1: responses to cloud forms this month; 2: responses included each month
+#: includes/admin/class-kubo-forms-admin.php:546
+#: includes/admin/class-kubo-forms-home-page.php:277
+#, php-format
+msgid "Cloud responses this month: %1$s of %2$s"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:560
+msgid "Close to a limit of your cloud plan"
+msgstr ""
+
+#. translators: %s: host of the Kubo Forms app (app.kuboforms.com)
+#: includes/admin/class-kubo-forms-admin.php:566
+#, php-format
+msgid "The plan is managed in the Kubo Forms app (%s), signing in with this same email."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:571
+msgid "In WordPress, Kubo Forms has no limits: the plan only counts the forms you host in the Kubo Forms cloud."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:572
+msgid "Pro goes with your Kubo Forms account: there is no license key to paste. Connect this site with the same email you paid with."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:575
+msgid "Already paid for Pro? It is on the Kubo Forms account of the email you paid with: connect this site with that email, or check your plan in the app."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:597
+msgid "It does not renew."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:599
+msgid "It renews every year."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:599
+msgid "It renews every month."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:611
+#: includes/admin/class-kubo-forms-home-page.php:229
+msgid "Suspended"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:625
+msgid "Send notifications through Kubo Forms"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:626
+msgid "Save"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:627
+msgid "Only the notifications to you and your team. Automatic replies to visitors always go out through WordPress, and so does any notification Kubo Forms cannot deliver."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:630
+#: includes/class-kubo-forms-privacy.php:171
+msgid "Recipients"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:643
+msgid "Bounced: notifications to this address go out through WordPress"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:644
+msgid "Marked as spam: notifications to this address go out through WordPress"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:652
+msgid "Verified"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:657
+msgid "To send to a paused address through Kubo Forms again, add it below: it gets a new link, and once it is confirmed the pause is lifted."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:663
+msgid "Add a recipient"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:664
+msgid "another@example.com"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:665
+msgid "Add"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:666
+msgid "Each address gets a link to confirm it. Until it is confirmed, notifications to it go out through WordPress."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:672
+msgid "Disconnect"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:673
+msgid "This site’s key stops working and notifications go out through WordPress again. Your Kubo Forms account stays."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:679
+msgid "Delete my Kubo Forms account"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:680
+msgid "Deletes the account with all its sites, recipients and notification log in Kubo. Kubo Forms sends a link to the account email, and the account is deleted only when it is opened and confirmed there. Nothing in this WordPress changes."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:698
+msgid "You are not allowed to change these settings."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:708
+msgid "Account created. Check your email and click the link to connect the site."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:715
+msgid "Site connected. Notifications now go out through Kubo Forms."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:717
+msgid "Kubo Forms has not received the confirmation yet. Click the link in the email and try again."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:722
+msgid "Saved."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:732
+msgid "That address is already verified."
+msgstr ""
+
+#. translators: %s: email address
+#: includes/admin/class-kubo-forms-admin.php:734
+#, php-format
+msgid "We have sent a link to %s to confirm it."
+msgstr ""
+
+#. translators: %s: masked email address, such as a••@example.com
+#: includes/admin/class-kubo-forms-admin.php:747
+#, php-format
+msgid "Check your email: we have sent %s a link to create your Kubo Forms app password."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:748
+msgid "Check your email: we have sent the account email a link to create your Kubo Forms app password."
+msgstr ""
+
+#. translators: %s: masked email address, such as a••@example.com
+#: includes/admin/class-kubo-forms-admin.php:761
+#, php-format
+msgid "Check your email: we have sent a link to %s. The account is deleted when you open it and confirm."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:762
+msgid "Check your email: we have sent a link to the account email. The account is deleted when you open it and confirm."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:768
+msgid "Disconnected. Notifications go out through WordPress."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:810
+msgid "The defaults for all your forms. Each form can change them in its own settings, in the editor."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:815
+#: includes/admin/class-kubo-forms-entries-page.php:498
+msgid "Notifications"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:816
+#: build/editor/index.js:1
+msgid "Send notifications to"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:820
+msgid "Kubo Mail"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:824
+msgid "Kubo CRM"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:828
+msgid "Kubo Analytics"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:832
+msgid "Your data"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:837
+msgid "Save changes"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-admin.php:856
+msgid "Shortcode"
+msgstr ""
+
+#. translators: %s: number of unread submissions
+#: includes/admin/class-kubo-forms-admin.php:878
+#, php-format
+msgid "(%s new)"
+msgid_plural "(%s new)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-kubo-forms-admin.php:900
+#: includes/class-kubo-forms-settings.php:153
+msgid "Send"
+msgstr ""
+
+#. translators: %s: number of new submissions
+#: includes/admin/class-kubo-forms-entries-page.php:78
+#, php-format
+msgid "%s new submission"
+msgid_plural "%s new submissions"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:127
+#: includes/admin/class-kubo-forms-entries-page.php:151
+#: includes/admin/class-kubo-forms-entries-page.php:202
+msgid "You are not allowed to manage submissions."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:220
+msgid "You are not allowed to export submissions."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:287
+msgid "hidden field"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:288
+msgid "sent too fast"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:289
+msgid "invalid token"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:290
+#: includes/admin/class-kubo-forms-entries-page.php:293
+msgid "marked by hand"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:316
+msgid "Sent"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:317
+msgid "Failed"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:318
+msgid "Not sent"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:319
+#: includes/admin/class-kubo-forms-entries-page.php:320
+msgid "Waiting"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:333
+msgid "You are not allowed to view submissions."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:346
+msgid "Everything your forms received, kept in your WordPress even if an email fails."
+msgstr ""
+
+#. translators: %s: number of submissions
+#: includes/admin/class-kubo-forms-entries-page.php:365
+#, php-format
+msgid "%s submission marked as read."
+msgid_plural "%s submissions marked as read."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of submissions
+#: includes/admin/class-kubo-forms-entries-page.php:367
+#, php-format
+msgid "%s submission marked as spam."
+msgid_plural "%s submissions marked as spam."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of submissions
+#: includes/admin/class-kubo-forms-entries-page.php:369
+#, php-format
+msgid "%s submission marked as not spam."
+msgid_plural "%s submissions marked as not spam."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of submissions
+#: includes/admin/class-kubo-forms-entries-page.php:371
+#, php-format
+msgid "%s submission is being sent to Kubo CRM again."
+msgid_plural "%s submissions are being sent to Kubo CRM again."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of grades
+#: includes/admin/class-kubo-forms-entries-page.php:373
+#, php-format
+msgid "%s grade sent by email."
+msgid_plural "%s grades sent by email."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of submissions
+#: includes/admin/class-kubo-forms-entries-page.php:375
+#, php-format
+msgid "%s submission deleted."
+msgid_plural "%s submissions deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:398
+msgid "Search submissions"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:413
+msgid "This submission does not exist or was deleted."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:422
+msgid "All submissions"
+msgstr ""
+
+#. translators: 1: submission id, 2: form title
+#: includes/admin/class-kubo-forms-entries-page.php:424
+#, php-format
+msgid "Submission #%1$d · %2$s"
+msgstr ""
+
+#. translators: %s: why it was marked as spam
+#: includes/admin/class-kubo-forms-entries-page.php:431
+#: includes/admin/class-kubo-forms-entries-table.php:261
+#, php-format
+msgid "Spam (%s)"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:439
+#: includes/class-kubo-forms-export.php:84
+#: includes/class-kubo-forms-mail.php:308
+#: includes/class-kubo-forms-privacy.php:89
+#: includes/class-kubo-forms-templates.php:328
+#: includes/class-kubo-forms-templates.php:458
+#: includes/class-kubo-forms-templates.php:545
+msgid "Yes"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:439
+#: includes/class-kubo-forms-export.php:84
+#: includes/class-kubo-forms-mail.php:308
+#: includes/class-kubo-forms-privacy.php:89
+#: includes/class-kubo-forms-templates.php:329
+#: includes/class-kubo-forms-templates.php:507
+#: includes/class-kubo-forms-templates.php:579
+msgid "No"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:452
+msgid "(not saved)"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:460
+msgid "Actions"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:462
+#: includes/admin/class-kubo-forms-entries-table.php:137
+#: includes/admin/class-kubo-forms-entries-table.php:227
+msgid "Not spam"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:462
+#: includes/admin/class-kubo-forms-entries-table.php:140
+msgid "Mark as spam"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:463
+#: includes/admin/class-kubo-forms-entries-table.php:146
+#: includes/admin/class-kubo-forms-entries-table.php:232
+msgid "Delete permanently"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:470
+#: includes/class-kubo-forms-privacy.php:105
+msgid "Grade"
+msgstr ""
+
+#. translators: 1: points scored, 2: total points
+#: includes/admin/class-kubo-forms-entries-page.php:472
+#: includes/class-kubo-forms-privacy.php:107
+#, php-format
+msgid "%1$s of %2$s points"
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/admin/class-kubo-forms-entries-page.php:490
+#, php-format
+msgid "Released on %s"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:492
+msgid "Send the grade by email"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:501
+msgid "Nothing is sent for spam."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:501
+msgid "Nothing was sent."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:505
+#: includes/class-kubo-forms-templates.php:45
+#: includes/class-kubo-forms-templates.php:176
+#: includes/class-kubo-forms-templates.php:437
+#: includes/class-kubo-forms-templates.php:585
+#: build/blocks/input/index.js:1
+msgid "Email"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:506
+msgid "Auto-reply"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:507
+msgid "Copy for the respondent"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:508
+msgid "Grade for the respondent"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:522
+msgid "Send to Kubo CRM again"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:529
+msgid "Consent"
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/admin/class-kubo-forms-entries-page.php:535
+#: includes/class-kubo-forms-privacy.php:99
+#, php-format
+msgid "Accepted on %s"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:536
+#: includes/class-kubo-forms-templates.php:182
+#: build/blocks/newsletter/index.js:3
+msgid "Newsletter"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-page.php:545
+#: includes/class-kubo-forms-privacy.php:112
+msgid "Sent from"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-table.php:90
+msgid "Submission"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-table.php:91
+#: includes/admin/class-kubo-forms-home-page.php:161
+#: includes/class-kubo-forms-export.php:66
+#: includes/class-kubo-forms-forms.php:33
+#: includes/class-kubo-forms-privacy.php:78
+#: build/blocks/form/index.js:1
+msgid "Form"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-table.php:92
+msgid "Notification"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-table.php:93
+#: includes/admin/class-kubo-forms-home-page.php:162
+#: includes/class-kubo-forms-export.php:66
+#: includes/class-kubo-forms-privacy.php:82
+#: includes/class-kubo-forms-templates.php:120
+#: build/blocks/input/index.js:1
+msgid "Date"
+msgstr ""
+
+#. translators: %s: number of submissions
+#: includes/admin/class-kubo-forms-entries-table.php:107
+#, php-format
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of submissions
+#: includes/admin/class-kubo-forms-entries-table.php:109
+#, php-format
+msgid "New <span class=\"count\">(%s)</span>"
+msgid_plural "New <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of submissions
+#: includes/admin/class-kubo-forms-entries-table.php:111
+#, php-format
+msgid "Spam <span class=\"count\">(%s)</span>"
+msgid_plural "Spam <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-kubo-forms-entries-table.php:139
+msgid "Mark as read"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-table.php:144
+msgid "Send grades by email"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-table.php:170
+msgid "Filter by form"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-table.php:172
+msgid "All forms"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-table.php:177
+msgid "Filter"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-table.php:184
+msgid "Export CSV"
+msgstr ""
+
+#. translators: %d: submission id
+#: includes/admin/class-kubo-forms-entries-table.php:207
+#, php-format
+msgid "Submission #%d"
+msgstr ""
+
+#. translators: 1: points scored, 2: total points
+#: includes/admin/class-kubo-forms-entries-table.php:218
+#, php-format
+msgid "Grade: %1$s/%2$s"
+msgstr ""
+
+#. translators: 1: points scored, 2: total points
+#: includes/admin/class-kubo-forms-entries-table.php:218
+msgid "released"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-table.php:221
+msgid "View"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-table.php:227
+#: includes/class-kubo-forms-export.php:118
+msgid "Spam"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-entries-table.php:281
+msgid "No submissions yet."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:70
+msgid "Kubo Forms home"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:98
+msgid "Your forms at a glance: what has come in, your Kubo Forms account and what Pro adds in the cloud."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:121
+msgid "Published forms"
+msgstr ""
+
+#. translators: %s: number of draft forms
+#: includes/admin/class-kubo-forms-home-page.php:124
+#, php-format
+msgid "%s draft"
+msgid_plural "%s drafts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-kubo-forms-home-page.php:126
+msgid "Submissions received, without spam"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:153
+msgid "Latest submissions"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:155
+msgid "No submissions yet. Put a form on any page with the “Kubo Form” block or its shortcode, and what people send will show up here."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:163
+#: includes/class-kubo-forms-export.php:66
+msgid "Status"
+msgstr ""
+
+#. translators: %d: submission id (accessibility text)
+#: includes/admin/class-kubo-forms-home-page.php:178
+#, php-format
+msgid "(submission #%d)"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:181
+#: includes/class-kubo-forms-export.php:117
+msgid "Read"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:185
+msgid "See all submissions"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:203
+msgid "Not connected"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:204
+msgid "A free Kubo Forms account sends your form notifications through Kubo’s mail server, more reliable than the one many hosts provide, and gives you forms with a link in the Kubo Forms cloud."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:205
+msgid "Optional: everything in WordPress works the same without it."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:207
+msgid "Connect in Settings"
+msgstr ""
+
+#. translators: %s: masked email address, such as a••@example.com
+#: includes/admin/class-kubo-forms-home-page.php:219
+#, php-format
+msgid "We have sent a link to %s. Click it, then open Settings to finish connecting the site."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:220
+msgid "We have sent you a link by email. Click it, then open Settings to finish connecting the site."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:223
+#: includes/admin/class-kubo-forms-home-page.php:244
+msgid "Go to Settings"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:256
+msgid "This month"
+msgstr ""
+
+#. translators: %s: how long ago, such as "5 mins"
+#: includes/admin/class-kubo-forms-home-page.php:290
+#, php-format
+msgid "Figures from %s ago. Opening Settings updates them."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:296
+msgid "Account settings"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:328
+msgid "Kubo Forms Pro"
+msgstr ""
+
+#. translators: %s: date until which the Pro plan is paid
+#: includes/admin/class-kubo-forms-home-page.php:334
+#, php-format
+msgid "You have Pro until %s"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:335
+msgid "You have Pro"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:339
+msgid "Pro is for the Kubo Forms cloud: more forms and responses, more notifications through Kubo’s mail server, no “Created with Kubo Forms” footer and quizzes in cloud forms. In WordPress, Kubo Forms has no limits, with or without Pro."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:355
+msgid "What Pro includes"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:357
+msgid "Your plan: Free"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:362
+msgid "In WordPress, Kubo Forms has no limits."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:363
+msgid "Every feature, form and submission on your site is free, with or without an account. Pro is a plan of your Kubo Forms account for what runs in the Kubo Forms cloud."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:367
+msgid "Free and Pro, side by side"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:372
+msgid "Forms and submissions in WordPress"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:372
+msgid "No limits"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:373
+msgid "Forms in the Kubo Forms cloud"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:374
+msgid "Cloud responses a month"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:375
+msgid "Notifications a month through Kubo’s mail server"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:375
+msgid "When they run out, they go out through WordPress: none are lost."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:376
+msgid "Cloud pages without the “Created with Kubo Forms” footer"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:377
+msgid "Quiz mode in cloud forms"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:377
+msgid "In WordPress, quizzes are free."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:389
+msgid "Pro goes with your Kubo Forms account, not with this site: there is no license key to paste and nothing to install. Use the same email here and in the Kubo Forms app."
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:393
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:407
+msgid "Included"
+msgstr ""
+
+#: includes/admin/class-kubo-forms-home-page.php:410
+msgid "Not included"
+msgstr ""
+
+#: includes/class-kubo-forms-cuenta.php:270
+msgid "This field adds an email address that receives your forms’ notifications."
+msgstr ""
+
+#: includes/class-kubo-forms-cuenta.php:363
+#: includes/class-kubo-forms-cuenta.php:495
+msgid "The site is not connected to Kubo Forms."
+msgstr ""
+
+#. translators: %s: email addresses, separated by commas
+#: includes/class-kubo-forms-cuenta.php:402
+#, php-format
+msgid "These addresses are not verified in your Kubo Forms account: %s. Add them in Kubo Forms → Settings."
+msgstr ""
+
+#: includes/class-kubo-forms-cuenta.php:403
+msgid "Some recipients are not verified in your Kubo Forms account. Add them in Kubo Forms → Settings."
+msgstr ""
+
+#. translators: %s: email addresses, separated by commas
+#: includes/class-kubo-forms-cuenta.php:417
+#, php-format
+msgid "Kubo Forms has paused these addresses because they bounced or marked a notification as spam: %s. Add them again in Kubo Forms → Settings to confirm them."
+msgstr ""
+
+#: includes/class-kubo-forms-cuenta.php:418
+msgid "Kubo Forms has paused some recipients because they bounced or marked a notification as spam. Add them again in Kubo Forms → Settings to confirm them."
+msgstr ""
+
+#. translators: %d: notifications included each month
+#: includes/class-kubo-forms-cuenta.php:426
+#, php-format
+msgid "This month’s %d Kubo Forms notifications are used up."
+msgstr ""
+
+#: includes/class-kubo-forms-cuenta.php:428
+msgid "This month’s Kubo Forms notifications are used up."
+msgstr ""
+
+#: includes/class-kubo-forms-cuenta.php:439
+msgid "I want to receive news and tips from Kubo by email. I can unsubscribe at any time."
+msgstr ""
+
+#: includes/class-kubo-forms-cuenta.php:479
+msgid "This field is the email of your Kubo Forms account."
+msgstr ""
+
+#: includes/class-kubo-forms-cuenta.php:481
+msgid "That email address is not valid."
+msgstr ""
+
+#: includes/class-kubo-forms-cuenta.php:483
+msgid "Kubo Forms does not accept this site’s address. It must start with http:// or https://."
+msgstr ""
+
+#: includes/class-kubo-forms-cuenta.php:485
+msgid "Too many attempts. Wait a while and try again."
+msgstr ""
+
+#: includes/class-kubo-forms-cuenta.php:487
+msgid "Kubo Forms could not send the confirmation email. Try again in a few minutes."
+msgstr ""
+
+#: includes/class-kubo-forms-cuenta.php:489
+msgid "Your Kubo Forms account already has the most recipients it can have."
+msgstr ""
+
+#: includes/class-kubo-forms-cuenta.php:491
+msgid "Kubo Forms no longer recognises this site. Create the account again to reconnect it."
+msgstr ""
+
+#: includes/class-kubo-forms-cuenta.php:493
+msgid "The site is not confirmed in Kubo Forms yet: click the link in the email."
+msgstr ""
+
+#: includes/class-kubo-forms-cuenta.php:497
+msgid "Could not reach Kubo Forms. Try again in a while."
+msgstr ""
+
+#: includes/class-kubo-forms-cuenta.php:499
+msgid "You already have a password for the Kubo Forms app: sign in with it. If you forgot it, use “Forgot your password” in the app."
+msgstr ""
+
+#: includes/class-kubo-forms-cuenta.php:501
+msgid "The Kubo Forms app cannot create the password right now. Try again in a while."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/class-kubo-forms-cuenta.php:507
+#, php-format
+msgid "Kubo Forms answered with an error (HTTP %d). Try again in a while."
+msgstr ""
+
+#: includes/class-kubo-forms-cuenta.php:720
+msgid "That is the license key Freemius sent you when you bought Pro. You don’t need it anywhere: Pro goes with your Kubo Forms account, the one with the email you paid with."
+msgstr ""
+
+#: includes/class-kubo-forms-endpoints.php:99
+#: includes/class-kubo-forms-endpoints.php:158
+msgid "This form does not exist."
+msgstr ""
+
+#: includes/class-kubo-forms-export.php:66
+msgid "ID"
+msgstr ""
+
+#: includes/class-kubo-forms-export.php:69
+#: build/blocks/choice/index.js:1
+#: build/blocks/input/index.js:1
+msgid "Points"
+msgstr ""
+
+#: includes/class-kubo-forms-export.php:69
+msgid "Total points"
+msgstr ""
+
+#: includes/class-kubo-forms-export.php:70
+#: build/editor/index.js:2
+msgid "Page"
+msgstr ""
+
+#. translators: %s: maximum file size, e.g. 5 MB
+#: includes/class-kubo-forms-files.php:187
+#: includes/class-kubo-forms-render.php:455
+#, php-format
+msgid "The file is too large. The maximum is %s."
+msgstr ""
+
+#: includes/class-kubo-forms-files.php:193
+msgid "The file could not be uploaded. Please try again."
+msgstr ""
+
+#. translators: %s: list of allowed file extensions, e.g. PDF, DOC, JPG
+#: includes/class-kubo-forms-files.php:201
+#, php-format
+msgid "This type of file is not allowed. Allowed: %s."
+msgstr ""
+
+#: includes/class-kubo-forms-files.php:382
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-kubo-forms-files.php:389
+msgid "This file is no longer available."
+msgstr ""
+
+#: includes/class-kubo-forms-forms.php:36
+msgid "Add new form"
+msgstr ""
+
+#: includes/class-kubo-forms-forms.php:37
+msgid "Edit form"
+msgstr ""
+
+#: includes/class-kubo-forms-forms.php:39
+msgid "Search forms"
+msgstr ""
+
+#: includes/class-kubo-forms-forms.php:40
+msgid "No forms yet."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-crm.php:131
+msgid "This field is for the connection key of Kubo CRM (kbw_…), from Integrations in Kubo CRM, only if you use Kubo CRM."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-crm.php:142
+msgid "That does not look like a Kubo CRM connection key. Copy it again from Integrations in Kubo CRM."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-crm.php:147
+msgid "The address must start with https://."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-crm.php:193
+msgid "Kubo CRM was disconnected."
+msgstr ""
+
+#. translators: %s: error from the HTTP library
+#: includes/class-kubo-forms-kubo-crm.php:221
+#, php-format
+msgid "Could not reach Kubo CRM: %s"
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-crm.php:235
+msgid "Too many tests in a row. Wait a few minutes and try again."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-crm.php:237
+msgid "Kubo CRM does not recognise this connection key, or the connection is paused there."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/class-kubo-forms-kubo-crm.php:240
+#, php-format
+msgid "Kubo CRM answered with an error (HTTP %d). Try again in a while."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-crm.php:389
+msgid "Sent by the Kubo CRM plugin."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-crm.php:393
+msgid "Switched off in Kubo CRM."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-crm.php:397
+#: includes/class-kubo-forms-kubo-crm.php:623
+msgid "The submission is too large for Kubo CRM."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-crm.php:455
+msgid "Kubo CRM kept receiving too many submissions, so this one was not delivered. You can retry it."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-crm.php:458
+msgid "Kubo CRM is receiving a lot of submissions; it will be retried in a few minutes."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-crm.php:504
+msgid "This form no longer sends to Kubo CRM."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-crm.php:508
+msgid "Kubo CRM is no longer connected."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-crm.php:518
+msgid "Sending submissions to Kubo CRM is off in Kubo Forms settings."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-crm.php:531
+msgid "Kubo CRM plugin"
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-crm.php:618
+msgid "The submission or the connection no longer exists."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-crm.php:804
+msgid "The answer did not come from Kubo CRM."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-crm.php:812
+msgid "Kubo CRM asked to wait (HTTP 429)."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-crm.php:817
+msgid "The address redirects somewhere else: paste the connection key again."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-crm.php:823
+msgid "Kubo CRM needs an email or a phone to create a lead, and this form has neither."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/class-kubo-forms-kubo-crm.php:826
+#, php-format
+msgid "Kubo CRM did not accept the submission (HTTP %d)."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-crm.php:832
+msgid "Kubo CRM does not recognise the connection key, or it is paused."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/class-kubo-forms-kubo-crm.php:835
+#, php-format
+msgid "Kubo CRM answered with an error (HTTP %d)."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-mail.php:313
+msgid "No valid email: the form has no email field with a valid address."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-mail.php:322
+msgid "The list chosen in this form is no longer in Kubo Mail: the subscription went to the list in Kubo Mail settings."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-mail.php:326
+msgid "Kubo Mail did not accept the subscription."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-mail.php:342
+#: build/blocks/newsletter/index.js:1
+msgid "Create a list in Kubo Mail: until then, the answer is only saved with the submission."
+msgstr ""
+
+#: includes/class-kubo-forms-kubo-mail.php:351
+msgid "No list: create a list in Kubo Mail. Until then, the answer is only saved with the submission."
+msgstr ""
+
+#: includes/class-kubo-forms-mail.php:57
+msgid "No valid recipient."
+msgstr ""
+
+#: includes/class-kubo-forms-mail.php:81
+msgid "Sent through Kubo Forms."
+msgstr ""
+
+#: includes/class-kubo-forms-mail.php:118
+msgid "Too many auto-replies to this address in the last hour."
+msgstr ""
+
+#: includes/class-kubo-forms-mail.php:153
+#: includes/class-kubo-forms-mail.php:189
+msgid "Too many emails to this address in the last hour."
+msgstr ""
+
+#. translators: %s: form title
+#: includes/class-kubo-forms-mail.php:166
+#, php-format
+msgid "Your answers to \"%s\""
+msgstr ""
+
+#. translators: 1: form title, 2: site name
+#: includes/class-kubo-forms-mail.php:168
+#, php-format
+msgid "You asked for a copy of your answers to \"%1$s\" on %2$s. This is what was received:"
+msgstr ""
+
+#. translators: %s: form title
+#: includes/class-kubo-forms-mail.php:208
+#, php-format
+msgid "Your grade for \"%s\""
+msgstr ""
+
+#. translators: 1: form title, 2: site name
+#: includes/class-kubo-forms-mail.php:210
+#, php-format
+msgid "This is your grade for \"%1$s\" on %2$s."
+msgstr ""
+
+#. translators: 1: {site_name} tag, 2: {form_title} tag. Keep the tags as they are.
+#: includes/class-kubo-forms-mail.php:265
+#, php-format
+msgid "[%1$s] New submission: %2$s"
+msgstr ""
+
+#. translators: %s: {entry_id} tag. Keep the tag as it is.
+#: includes/class-kubo-forms-mail.php:275
+#, php-format
+msgid "Submission #%s, saved in Kubo Forms."
+msgstr ""
+
+#. translators: %s: {entry_url} tag, the link to the submission in WordPress. Keep the tag as it is.
+#: includes/class-kubo-forms-mail.php:277
+#, php-format
+msgid "See it in WordPress: %s"
+msgstr ""
+
+#. translators: %s: {site_name} tag. Keep the tag as it is.
+#: includes/class-kubo-forms-mail.php:287
+#, php-format
+msgid "We have received your message — %s"
+msgstr ""
+
+#: includes/class-kubo-forms-mail.php:297
+msgid ""
+"Hello,\n"
+"\n"
+"Thank you for writing to us. We have received your message and will reply as soon as we can.\n"
+"\n"
+"Best regards,\n"
+"{site_name}\n"
+"{site_url}"
+msgstr ""
+
+#: includes/class-kubo-forms-mail.php:332
+msgid "WordPress could not send the email (wp_mail returned false)."
+msgstr ""
+
+#. translators: %s: why Kubo Forms did not deliver the notification
+#: includes/class-kubo-forms-mail.php:336
+#, php-format
+msgid "Kubo Forms did not deliver it: %s Sent through WordPress."
+msgstr ""
+
+#. translators: 1: why Kubo Forms did not deliver the notification; 2: the WordPress error
+#: includes/class-kubo-forms-mail.php:338
+#, php-format
+msgid "Kubo Forms did not deliver it: %1$s WordPress could not send it either: %2$s"
+msgstr ""
+
+#: includes/class-kubo-forms-plugin.php:155
+msgid "A separate checkbox to subscribe to your newsletter, never pre-ticked and never required: whoever ticks it joins your Kubo Mail list."
+msgstr ""
+
+#: includes/class-kubo-forms-plugin.php:261
+msgid "Kubo Forms: choose a published form."
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:44
+#: includes/class-kubo-forms-privacy.php:58
+msgid "Kubo Forms submissions"
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:118
+msgid "Form submissions"
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:159
+msgid "Controller"
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:163
+msgid "Purpose"
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:164
+msgid "Answering your request."
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:167
+msgid "Legal basis"
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:168
+msgid "Your consent."
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:172
+msgid "No data is passed on to third parties, except where required by law."
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:175
+msgid "Rights"
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:176
+msgid "Access, rectify and erase your data, and the other rights explained in the additional information."
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:197
+#: build/blocks/privacy-info/index.js:1
+msgid "Additional information"
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:199
+#: build/blocks/privacy-info/index.js:1
+msgid "Privacy policy"
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:204
+#: build/blocks/privacy-info/index.js:1
+msgid "Basic data protection information"
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:217
+msgid "When you send a form on this site, what you write in it is saved in this site's database, with the date, the page you sent it from and, if the form asks for it, the text you accepted and when. The site owner receives it by email."
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:218
+msgid "If the form sends an automatic reply, it goes only to the email address you wrote in it."
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:219
+msgid "If this site uses Kubo CRM, what you write in a form (not the files you attach) is also sent to Kubo CRM so that the site's team can answer and follow up your request."
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:220
+msgid "If this site sends its form notifications through a Kubo Forms account, each notification (what you wrote, as the email the site's team receives) passes through the Kubo Forms mail server on its way; Kubo Forms does not keep its content."
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:221
+msgid "If a form lets you attach a file, it is saved on this site, only the site's administrators can download it, and it is deleted with your message."
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:222
+msgid "If a form is a quiz, your grade is saved with your answers. If the grade is sent later, it goes only to the email address you wrote in the form."
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:223
+msgid "Your IP address is not saved with your message. To limit automated submissions, a one-way fingerprint of it is kept for ten minutes."
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:224
+msgid "Messages are deleted automatically after the period set for each form (12 months unless changed here), and messages marked as spam after 14 days."
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:225
+msgid "If a form has a newsletter checkbox and you tick it, and this site uses Kubo Mail, your email address and name are sent to Kubo Mail to subscribe you; Kubo Mail asks you to confirm by email first."
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:226
+msgid "You can ask for a copy of your messages or for them to be deleted using the contact details in this policy."
+msgstr ""
+
+#: includes/class-kubo-forms-privacy.php:228
+msgid "Suggested text, to adapt to how you use your forms:"
+msgstr ""
+
+#: includes/class-kubo-forms-render.php:151
+msgid "Send me a copy of my answers"
+msgstr ""
+
+#: includes/class-kubo-forms-render.php:183
+msgid "Sending…"
+msgstr ""
+
+#: includes/class-kubo-forms-render.php:184
+msgid "The message could not be sent. Check your connection and try again."
+msgstr ""
+
+#: includes/class-kubo-forms-render.php:207
+msgid "Your grade will be sent to you by email once it is released."
+msgstr ""
+
+#. translators: 1: points scored, 2: total points
+#: includes/class-kubo-forms-render.php:212
+#, php-format
+msgid "Your score: %1$s of %2$s points"
+msgstr ""
+
+#: includes/class-kubo-forms-render.php:214
+msgid "Correct"
+msgstr ""
+
+#: includes/class-kubo-forms-render.php:214
+msgid "Incorrect"
+msgstr ""
+
+#. translators: %s: the correct answer or answers
+#: includes/class-kubo-forms-render.php:220
+#, php-format
+msgid "Correct answer: %s"
+msgid_plural "Correct answers: %s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: current section number, 2: number of sections
+#: includes/class-kubo-forms-render.php:264
+#, php-format
+msgid "Section %1$s of %2$s"
+msgstr ""
+
+#: includes/class-kubo-forms-render.php:278
+msgid "Back"
+msgstr ""
+
+#: includes/class-kubo-forms-render.php:279
+msgid "Next"
+msgstr ""
+
+#: includes/class-kubo-forms-render.php:346
+msgid "Leave this field empty"
+msgstr ""
+
+#. translators: %s: points of a quiz question
+#: includes/class-kubo-forms-render.php:398
+#, php-format
+msgid "(%s point)"
+msgid_plural "(%s points)"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: allowed file types, e.g. PDF, DOC, JPG; 2: maximum size, e.g. 5 MB
+#: includes/class-kubo-forms-render.php:462
+#: build/blocks/file/index.js:2
+#, php-format,js-format
+msgid "%1$s · up to %2$s"
+msgstr ""
+
+#: includes/class-kubo-forms-submission.php:113
+msgid "The file could not be saved. Please try again."
+msgstr ""
+
+#: includes/class-kubo-forms-submission.php:231
+msgid "Please choose a file."
+msgstr ""
+
+#: includes/class-kubo-forms-submission.php:263
+msgid "You need to accept this to send the form."
+msgstr ""
+
+#: includes/class-kubo-forms-submission.php:263
+msgid "This field is required."
+msgstr ""
+
+#: includes/class-kubo-forms-submission.php:323
+msgid "Enter a valid email address."
+msgstr ""
+
+#: includes/class-kubo-forms-submission.php:327
+msgid "Enter a valid phone number."
+msgstr ""
+
+#: includes/class-kubo-forms-submission.php:329
+msgid "Enter a number."
+msgstr ""
+
+#: includes/class-kubo-forms-submission.php:332
+msgid "Enter a full web address, starting with https://"
+msgstr ""
+
+#: includes/class-kubo-forms-submission.php:336
+msgid "Enter a valid date."
+msgstr ""
+
+#: includes/class-kubo-forms-submission.php:339
+msgid "Choose one of the options."
+msgstr ""
+
+#: includes/class-kubo-forms-submission.php:342
+msgid "Choose from the options."
+msgstr ""
+
+#. translators: %d: minimum number of characters
+#: includes/class-kubo-forms-submission.php:366
+#, php-format
+msgid "Enter at least %d character."
+msgid_plural "Enter at least %d characters."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: maximum number of characters
+#: includes/class-kubo-forms-submission.php:370
+#, php-format
+msgid "Enter at most %d character."
+msgid_plural "Enter at most %d characters."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: the smallest number allowed
+#: includes/class-kubo-forms-submission.php:374
+#, php-format
+msgid "Enter a number of at least %s."
+msgstr ""
+
+#. translators: %s: the largest number allowed
+#: includes/class-kubo-forms-submission.php:378
+#, php-format
+msgid "Enter a number of at most %s."
+msgstr ""
+
+#: includes/class-kubo-forms-submission.php:394
+msgid "Use digits only."
+msgstr ""
+
+#: includes/class-kubo-forms-submission.php:395
+msgid "Use letters only."
+msgstr ""
+
+#: includes/class-kubo-forms-submission.php:396
+msgid "Use only letters and digits, without spaces."
+msgstr ""
+
+#: includes/class-kubo-forms-submission.php:397
+msgid "Enter a five-digit Spanish postcode."
+msgstr ""
+
+#: includes/class-kubo-forms-submission.php:398
+msgid "Enter a valid DNI or NIE, with its letter."
+msgstr ""
+
+#: includes/class-kubo-forms-submission.php:481
+msgid "Thank you. We have received your message."
+msgstr ""
+
+#: includes/class-kubo-forms-submission.php:482
+msgid "Please check the fields marked below."
+msgstr ""
+
+#: includes/class-kubo-forms-submission.php:483
+msgid "This form had been open for too long. Please send it again."
+msgstr ""
+
+#: includes/class-kubo-forms-submission.php:484
+msgid "Too many submissions in a short time. Please wait a few minutes and try again."
+msgstr ""
+
+#: includes/class-kubo-forms-submission.php:485
+#: build/editor/index.js:4
+msgid "This form is closed and is not accepting responses."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:44
+#: includes/class-kubo-forms-templates.php:186
+#: build/blocks/input/index.js:1
+msgid "Name"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:46
+#: build/blocks/input/index.js:1
+msgid "Phone"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:47
+#: build/blocks/textarea/index.js:1
+msgid "Message"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:56
+msgid "Contact"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:57
+msgid "Name, email, phone and a message."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:61
+msgid "Quote request"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:62
+msgid "What they need, by when and the details, to send a quote."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:67
+#: build/blocks/input/index.js:1
+msgid "Company"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:71
+msgid "What do you need?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:75
+#: includes/class-kubo-forms-templates.php:286
+#: includes/class-kubo-forms-templates.php:433
+#: includes/class-kubo-forms-templates.php:497
+#: build/blocks/choice/index.js:1
+msgid "Choose one"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:76
+msgid "Service 1"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:76
+msgid "Service 2"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:76
+#: includes/class-kubo-forms-templates.php:375
+#: includes/class-kubo-forms-templates.php:405
+#: includes/class-kubo-forms-templates.php:434
+#: includes/class-kubo-forms-templates.php:498
+#: build/blocks/choice/index.js:1
+msgid "Other"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:82
+msgid "When do you need it?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:85
+msgid "As soon as possible"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:85
+msgid "In 1 to 3 months"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:85
+msgid "No rush"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:88
+msgid "Tell us about the project"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:95
+msgid "Call me back"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:96
+msgid "A name, a phone number and the best time to call."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:103
+msgid "Best time to call"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:106
+#: includes/class-kubo-forms-templates.php:128
+msgid "Morning"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:106
+#: includes/class-kubo-forms-templates.php:128
+msgid "Afternoon"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:106
+msgid "Any time"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:114
+msgid "Booking"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:115
+msgid "A date, a time of day and how many people."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:124
+msgid "Time of day"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:128
+msgid "Evening"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:131
+msgid "Number of people"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:132
+msgid "Anything we should know?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:138
+msgid "Job application"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:139
+msgid "Contact details, the position, a CV, a portfolio link and a cover letter."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:147
+msgid "Position"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:151
+msgid "Open application"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:151
+msgid "Position 1"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:154
+#: build/blocks/file/index.js:2
+msgid "CV"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:155
+msgid "LinkedIn or portfolio"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:156
+msgid "Why would you like to work with us?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:162
+msgid "Feedback"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:163
+msgid "A rating and what could be better. The email is optional."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:168
+msgid "How would you rate us?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:172
+msgid "Very good"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:172
+msgid "Good"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:172
+msgid "Fair"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:172
+msgid "Poor"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:175
+msgid "What could we do better?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:176
+msgid "Only if you want us to reply."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:183
+msgid "An email address and, if they want, a name."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:241
+msgid "Canberra"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:242
+msgid "Mars"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:243
+msgid "Venus"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:245
+msgid "Quiz with a score"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:246
+msgid "Questions that mark themselves, with points, feedback and the score when sending."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:255
+msgid "To send you your score if it is published later."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:258
+msgid "What is the capital of Australia?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:260
+msgid "Sydney"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:260
+msgid "Melbourne"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:260
+msgid "Perth"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:263
+msgid "Right: Canberra has been the capital since 1913."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:264
+msgid "It is Canberra, built as a compromise between Sydney and Melbourne."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:268
+msgid "Which of these are planets of the Solar System?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:270
+msgid "Pluto"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:270
+msgid "The Moon"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:273
+msgid "Right: Mars and Venus. Pluto has been a dwarf planet since 2006."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:274
+msgid "They are Mars and Venus: Pluto is a dwarf planet and the Moon is a satellite."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:275
+msgid "Choose all that apply."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:279
+msgid "How many sides does a hexagon have?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:285
+msgid "A hexagon has six sides."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:291
+msgid "Which gas do plants take from the air to make their food?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:294
+msgid "A short answer."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:296
+msgid "Carbon dioxide"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:299
+msgid "It is carbon dioxide (CO2)."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:305
+msgid "In which year did the Second World War end?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:311
+msgid "It ended in 1945."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:331
+msgid "Survey in sections"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:332
+msgid "Sections with a progress bar, and each answer leads to the questions that fit."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:337
+msgid "Have you used our product?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:354
+msgid "Your experience"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:355
+msgid "A few questions about how you use it."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:362
+msgid "How often do you use it?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:366
+msgid "Every day"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:366
+msgid "Every week"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:366
+msgid "Every month"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:366
+msgid "Less often"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:372
+msgid "What do you use it for?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:375
+msgid "Work"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:375
+msgid "Studies"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:375
+msgid "Personal projects"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:381
+msgid "How satisfied are you?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:385
+msgid "Very satisfied"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:385
+msgid "Satisfied"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:385
+msgid "Neither satisfied nor dissatisfied"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:385
+msgid "Dissatisfied"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:385
+msgid "Very dissatisfied"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:388
+msgid "What would you improve?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:393
+msgid "Before you try it"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:394
+msgid "Tell us what has held you back."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:402
+msgid "What has stopped you so far?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:405
+msgid "I did not know about it"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:405
+msgid "The price"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:405
+msgid "I use something else"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:405
+msgid "I do not need it"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:411
+msgid "Would you like to try it?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:415
+msgid "Maybe"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:422
+msgid "To finish"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:423
+msgid "Two last questions."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:430
+#: build/blocks/choice/index.js:1
+msgid "How did you hear about us?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:434
+#: build/blocks/choice/index.js:1
+msgid "Search engine"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:434
+#: build/blocks/choice/index.js:1
+msgid "Social media"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:434
+#: build/blocks/choice/index.js:1
+msgid "A recommendation"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:437
+msgid "Only if you want us to tell you about the results."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:460
+msgid "Event registration"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:461
+msgid "Details, the session, preferences and consent, with a copy for whoever asks and a closing message."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:464
+msgid "Registration for this event is closed."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:470
+msgid "Company or organisation"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:474
+msgid "Which session will you attend?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:478
+msgid "Morning (10:00 to 13:00)"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:478
+msgid "Afternoon (16:00 to 19:00)"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:478
+msgid "Both"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:484
+msgid "Which workshops interest you?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:487
+msgid "Workshop 1"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:487
+msgid "Workshop 2"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:487
+msgid "Workshop 3"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:488
+msgid "As many as you like: it helps us plan the rooms."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:494
+msgid "Dietary requirements"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:498
+msgid "None"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:498
+msgid "Vegetarian"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:498
+msgid "Vegan"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:498
+msgid "Gluten-free"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:504
+msgid "Do you need any accessibility support?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:513
+msgid "Tell us what you need"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:547
+msgid "Rating and NPS"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:548
+msgid "How likely they are to recommend you (0 to 10), a score out of 5, why, and whether you may contact them."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:553
+msgid "How likely are you to recommend us to a friend or colleague?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:558
+msgid "0 is not at all likely and 10 is extremely likely."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:564
+msgid "Overall, how would you rate your experience?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:568
+msgid "5 - Excellent"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:568
+msgid "4 - Good"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:568
+msgid "3 - Fair"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:568
+msgid "2 - Poor"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:568
+msgid "1 - Very poor"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:571
+msgid "What is the main reason for your score?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:575
+msgid "May we contact you about your answers?"
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:709
+msgid "I want to receive news by email. I can unsubscribe at any time."
+msgstr ""
+
+#: includes/class-kubo-forms-templates.php:720
+#: build/blocks/consent/index.js:1
+msgid "I have read and accept the privacy policy."
+msgstr ""
+
+#. translators: %s: URL of the site's privacy policy
+#: includes/class-kubo-forms-templates.php:723
+#, php-format
+msgid "I have read and accept the <a href=\"%s\">privacy policy</a>."
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Field"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Label"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Field name"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "The key of this value in each submission and in what is sent to Kubo CRM or Kubo Mail. Changing it later separates old and new submissions."
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Required"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/newsletter/index.js:3
+#: build/blocks/textarea/index.js:1
+msgid "Help text"
+msgstr ""
+
+#. translators: 1: section number, 2: section title
+#: build/blocks/choice/index.js:1
+#: build/blocks/section/index.js:1
+#, js-format
+msgid "Go to section %1$d (%2$s)"
+msgstr ""
+
+#. translators: %d: section number
+#: build/blocks/choice/index.js:1
+#: build/blocks/section/index.js:1
+#, js-format
+msgid "Go to section %d"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/section/index.js:1
+msgid "Submit the form"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+msgid "Go to a section based on the answer"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+msgid "Choose where each answer goes"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+msgid "Add a section below this question first."
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+msgid "Continue to the next section"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "is"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "is not"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "contains"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "does not contain"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "is filled in"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "is empty"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "is ticked"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "is not ticked"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Conditional logic"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Show this field only if…"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "While it is hidden, it is not sent and not required."
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "A field can only depend on the fields above it. Add those first."
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Show it when"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "all these are true"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "any of these is true"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "(field not found)"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Condition"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Value"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "— Choose —"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Remove this condition"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Add a condition"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/section/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Any text"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/section/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Digits only"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/section/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Letters only"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/section/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Letters and digits, without spaces"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/section/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Spanish postcode"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/consent/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/section/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Spanish DNI or NIE"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/input/index.js:1
+#: build/editor/index.js:4
+msgid "Quiz"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/input/index.js:1
+msgid "Accepted answers"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/input/index.js:1
+msgid "One per line. Upper and lower case and extra spaces do not matter."
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/input/index.js:1
+msgid "Correct answers"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/input/index.js:1
+msgid "Correct answer"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/input/index.js:1
+msgid "— None —"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/input/index.js:1
+msgid "Message if the answer is right"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/input/index.js:1
+msgid "Message if the answer is wrong"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "(no label)"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+#: build/blocks/file/index.js:1
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "conditional"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+msgid "Dropdown"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+msgid "Radio buttons"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+msgid "Checkboxes"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+msgid "Display"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+msgid "First line of the dropdown"
+msgstr ""
+
+#: build/blocks/choice/index.js:1
+msgid "Options, one per line"
+msgstr ""
+
+#: build/blocks/consent/index.js:1
+msgid "Privacy acceptance"
+msgstr ""
+
+#: build/blocks/file/index.js:1
+msgid "Documents (PDF, Word, ODT, RTF, TXT)"
+msgstr ""
+
+#: build/blocks/file/index.js:1
+msgid "Images (JPG, PNG, GIF, WebP)"
+msgstr ""
+
+#: build/blocks/file/index.js:1
+msgid "Spreadsheets (Excel, ODS, CSV)"
+msgstr ""
+
+#: build/blocks/file/index.js:1
+msgid "Allowed files"
+msgstr ""
+
+#: build/blocks/file/index.js:1
+msgid "Each file is checked by its content, not by its name. Web pages, scripts and SVG are never allowed."
+msgstr ""
+
+#: build/blocks/file/index.js:1
+msgid "Maximum size"
+msgstr ""
+
+#: build/blocks/file/index.js:1
+msgid "It cannot be more than what your server accepts."
+msgstr ""
+
+#: build/blocks/file/index.js:2
+msgid "A CV in PDF or Word."
+msgstr ""
+
+#: build/blocks/file/index.js:2
+msgid "Photo"
+msgstr ""
+
+#: build/blocks/file/index.js:2
+msgid "A photo, up to 10 MB."
+msgstr ""
+
+#: build/blocks/form/index.js:1
+msgid "Choose a form…"
+msgstr ""
+
+#: build/blocks/form/index.js:1
+msgid "(no title)"
+msgstr ""
+
+#: build/blocks/form/index.js:1
+msgid "Kubo Form"
+msgstr ""
+
+#: build/blocks/form/index.js:1
+msgid "Create a form in Kubo Forms first."
+msgstr ""
+
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Response validation"
+msgstr ""
+
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Minimum length (characters)"
+msgstr ""
+
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Maximum length (characters)"
+msgstr ""
+
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Format"
+msgstr ""
+
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "A fixed list, so every check is fast and the same in the browser and on the server."
+msgstr ""
+
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Minimum"
+msgstr ""
+
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Maximum"
+msgstr ""
+
+#: build/blocks/input/index.js:1
+msgid "Text"
+msgstr ""
+
+#: build/blocks/input/index.js:1
+msgid "Number"
+msgstr ""
+
+#: build/blocks/input/index.js:1
+msgid "Website"
+msgstr ""
+
+#: build/blocks/input/index.js:1
+msgid "first name"
+msgstr ""
+
+#: build/blocks/input/index.js:1
+msgid "Last name"
+msgstr ""
+
+#: build/blocks/input/index.js:1
+msgid "surname"
+msgstr ""
+
+#: build/blocks/input/index.js:1
+msgid "mobile"
+msgstr ""
+
+#: build/blocks/input/index.js:1
+msgid "Type"
+msgstr ""
+
+#: build/blocks/input/index.js:1
+#: build/blocks/textarea/index.js:1
+msgid "Placeholder"
+msgstr ""
+
+#: build/blocks/newsletter/index.js:1
+msgid "The answer is saved with each submission and shown in the CSV. With the Kubo Mail plugin connected, whoever ticks it joins your list."
+msgstr ""
+
+#: build/blocks/newsletter/index.js:1
+msgid "Sending sign-ups to Kubo Mail is off in Kubo Forms settings: until you turn it on, the answer is only saved with the submission."
+msgstr ""
+
+#. translators: %s: Kubo Mail list name
+#: build/blocks/newsletter/index.js:2
+#, js-format
+msgid "The one in Kubo Mail settings (%s)"
+msgstr ""
+
+#: build/blocks/newsletter/index.js:2
+msgid "The one in Kubo Mail settings"
+msgstr ""
+
+#: build/blocks/newsletter/index.js:2
+msgid "A list that is no longer in Kubo Mail"
+msgstr ""
+
+#: build/blocks/newsletter/index.js:2
+msgid "The list chosen for this checkbox is no longer in Kubo Mail: until you choose another, whoever ticks it joins the list in Kubo Mail settings."
+msgstr ""
+
+#. translators: %s: Kubo Mail list name
+#: build/blocks/newsletter/index.js:3
+#, js-format
+msgid "Whoever ticks it joins your Kubo Mail list “%s”, after confirming their email."
+msgstr ""
+
+#: build/blocks/newsletter/index.js:3
+msgid "Whoever ticks it joins your Kubo Mail list, after confirming their email."
+msgstr ""
+
+#: build/blocks/newsletter/index.js:3
+msgid "Kubo Mail list"
+msgstr ""
+
+#: build/blocks/newsletter/index.js:3
+msgid "Newsletter checkbox"
+msgstr ""
+
+#: build/blocks/privacy-info/index.js:1
+msgid "A starting point for a contact form, not legal advice: adapt each line to what you do with the data. Empty lines use the suggested text."
+msgstr ""
+
+#: build/blocks/section/index.js:1
+msgid "Continue to this section"
+msgstr ""
+
+#: build/blocks/section/index.js:1
+msgid "Section"
+msgstr ""
+
+#: build/blocks/section/index.js:1
+msgid "After the previous section"
+msgstr ""
+
+#: build/blocks/section/index.js:1
+msgid "Questions with jumps in the previous section decide first."
+msgstr ""
+
+#: build/blocks/section/index.js:1
+msgid "Title"
+msgstr ""
+
+#: build/blocks/section/index.js:1
+msgid "Description"
+msgstr ""
+
+#. translators: %s: where the previous section goes
+#: build/blocks/section/index.js:2
+#, js-format
+msgid "After the previous section: %s"
+msgstr ""
+
+#: build/blocks/section/index.js:2
+msgid "Untitled section"
+msgstr ""
+
+#: build/blocks/textarea/index.js:1
+msgid "Rows"
+msgstr ""
+
+#: build/editor/index.js:1
+msgid "Start from a template"
+msgstr ""
+
+#: build/editor/index.js:1
+msgid "Pick a starting point. Afterwards, drag fields in from the left panel, reorder them and change any text."
+msgstr ""
+
+#: build/editor/index.js:1
+msgid "Blank form"
+msgstr ""
+
+#: build/editor/index.js:1
+msgid "No fields: add your own from the left panel."
+msgstr ""
+
+#: build/editor/index.js:1
+msgid "3 months"
+msgstr ""
+
+#: build/editor/index.js:1
+msgid "6 months"
+msgstr ""
+
+#: build/editor/index.js:1
+msgid "12 months"
+msgstr ""
+
+#: build/editor/index.js:1
+msgid "24 months"
+msgstr ""
+
+#: build/editor/index.js:1
+msgid "Never delete"
+msgstr ""
+
+#: build/editor/index.js:1
+msgid "Form settings"
+msgstr ""
+
+#. translators: %s: the default notification address
+#: build/editor/index.js:2
+#, js-format
+msgid "One or more addresses, separated by commas. Empty: %s."
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "Button text"
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "Delete submissions after"
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "Personal data should not be kept longer than needed. Spam is deleted after 14 days."
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "Each valid submission becomes a lead. Spam, files and the newsletter checkbox are not sent."
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "Kubo CRM is connected, but sending submissions to it is off in Kubo Forms settings."
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "Insert it with the “Kubo Form” block or this shortcode:"
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "Emails"
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "You can use these tags in the subject and the text. Each one is replaced by what was sent:"
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "Notification subject"
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "Notification text"
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "Empty: every field of the submission."
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "Send an automatic reply"
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "To the address written in the form’s email field, once the submission is saved. Not to spam."
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "This form has no email field, so the reply has nowhere to go. Add the “Email” field."
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "Reply subject"
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "Reply text"
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "Anyone can type someone else’s address in a form. {all_fields} would send what they wrote to that person, in your name: use it only if you need it."
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "After sending"
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "Whoever sends the form"
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "Sees a message"
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "Goes to a page of your site"
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "Goes to an address"
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "Message after sending"
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "A thank-you page is where an ad or analytics tool counts the conversion. If the page stops being published, the form shows the message instead."
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "— Choose a page —"
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "Address"
+msgstr ""
+
+#: build/editor/index.js:2
+msgid "This is not a web address (it must start with https:// or http://). Until it is, the form shows the message."
+msgstr ""
+
+#. translators: %s: a website host, e.g. example.com
+#: build/editor/index.js:3
+#, js-format
+msgid "This address is on another site (%s). Check it: everyone who sends the form will go there."
+msgstr ""
+
+#: build/editor/index.js:3
+msgid "Responses"
+msgstr ""
+
+#: build/editor/index.js:3
+msgid "Shuffle the questions"
+msgstr ""
+
+#: build/editor/index.js:3
+msgid "Within each section. Questions with conditional logic, and the privacy and newsletter checkboxes, stay where they are."
+msgstr ""
+
+#: build/editor/index.js:3
+msgid "Shuffle the options"
+msgstr ""
+
+#: build/editor/index.js:3
+msgid "Pre-fill from the link"
+msgstr ""
+
+#. translators: %s: an example address ending, e.g. ?kf_name=Ana
+#: build/editor/index.js:4
+#, js-format
+msgid "Add the field name and the answer to the page address, e.g. %s. Not for files or checkboxes."
+msgstr ""
+
+#: build/editor/index.js:4
+msgid "Send respondents a copy of their answers"
+msgstr ""
+
+#: build/editor/index.js:4
+msgid "Only to whoever ticks the box, to the email they wrote, through WordPress and at most three an hour per address."
+msgstr ""
+
+#: build/editor/index.js:4
+msgid "Add an email field: without one there is nowhere to send the copy, and the box does not show."
+msgstr ""
+
+#: build/editor/index.js:4
+msgid "Closed: not accepting responses"
+msgstr ""
+
+#: build/editor/index.js:4
+msgid "Close it on"
+msgstr ""
+
+#: build/editor/index.js:4
+msgid "In your computer’s time. Empty: it stays open."
+msgstr ""
+
+#: build/editor/index.js:4
+msgid "Message when it is closed"
+msgstr ""
+
+#: build/editor/index.js:4
+msgid "Make this a quiz"
+msgstr ""
+
+#: build/editor/index.js:4
+msgid "Set the correct answer and the points in each question. The server grades each response: the answers never appear in the page."
+msgstr ""
+
+#: build/editor/index.js:4
+msgid "Release the grade"
+msgstr ""
+
+#: build/editor/index.js:4
+msgid "Right after submitting"
+msgstr ""
+
+#: build/editor/index.js:4
+msgid "Later, by email, when you send it"
+msgstr ""
+
+#: build/editor/index.js:4
+msgid "Add an email field: the grade is sent to the address the respondent writes."
+msgstr ""
+
+#: build/editor/index.js:4
+msgid "Send it from Submissions: select the responses and choose “Send grades by email”."
+msgstr ""
+
+#: build/editor/index.js:4
+msgid "Respondents see the questions they missed"
+msgstr ""
+
+#: build/editor/index.js:4
+msgid "Respondents see the correct answers"
+msgstr ""
+
+#: build/editor/index.js:4
+msgid "Respondents see the points of each question"
+msgstr ""
+
+#: build/blocks/choice/block.json
+msgctxt "block title"
+msgid "Choice field"
+msgstr ""
+
+#: build/blocks/choice/block.json
+msgctxt "block description"
+msgid "A dropdown, radio buttons or checkboxes."
+msgstr ""
+
+#: build/blocks/consent/block.json
+msgctxt "block title"
+msgid "Acceptance checkbox"
+msgstr ""
+
+#: build/blocks/consent/block.json
+msgctxt "block description"
+msgid "A checkbox to accept the privacy policy or terms. Never pre-ticked."
+msgstr ""
+
+#: build/blocks/file/block.json
+msgctxt "block title"
+msgid "File upload"
+msgstr ""
+
+#: build/blocks/file/block.json
+msgctxt "block description"
+msgid "A file the visitor attaches: a CV, a photo, a document. Checked by its content and downloadable only from the admin."
+msgstr ""
+
+#: build/blocks/file/block.json
+msgctxt "block keyword"
+msgid "upload"
+msgstr ""
+
+#: build/blocks/file/block.json
+msgctxt "block keyword"
+msgid "file"
+msgstr ""
+
+#: build/blocks/file/block.json
+msgctxt "block keyword"
+msgid "attachment"
+msgstr ""
+
+#: build/blocks/file/block.json
+msgctxt "block keyword"
+msgid "cv"
+msgstr ""
+
+#: build/blocks/form/block.json
+msgctxt "block title"
+msgid "Kubo Form"
+msgstr ""
+
+#: build/blocks/form/block.json
+msgctxt "block description"
+msgid "Insert a form created in Kubo Forms."
+msgstr ""
+
+#: build/blocks/form/block.json
+msgctxt "block keyword"
+msgid "form"
+msgstr ""
+
+#: build/blocks/form/block.json
+msgctxt "block keyword"
+msgid "contact"
+msgstr ""
+
+#: build/blocks/form/block.json
+msgctxt "block keyword"
+msgid "kubo"
+msgstr ""
+
+#: build/blocks/input/block.json
+msgctxt "block title"
+msgid "Text field"
+msgstr ""
+
+#: build/blocks/input/block.json
+msgctxt "block description"
+msgid "A one-line field: text, email, phone, number, URL or date."
+msgstr ""
+
+#: build/blocks/newsletter/block.json
+msgctxt "block title"
+msgid "Newsletter checkbox"
+msgstr ""
+
+#: build/blocks/newsletter/block.json
+msgctxt "block description"
+msgid "A separate checkbox to subscribe to your newsletter. Never pre-ticked and never required. With Kubo Mail connected, whoever ticks it joins your list."
+msgstr ""
+
+#: build/blocks/privacy-info/block.json
+msgctxt "block title"
+msgid "Basic data protection information"
+msgstr ""
+
+#: build/blocks/privacy-info/block.json
+msgctxt "block description"
+msgid "The first layer of data protection information: who is responsible, why, on what basis, who receives the data and the person's rights, with a link to your privacy policy. Put it next to the button."
+msgstr ""
+
+#: build/blocks/section/block.json
+msgctxt "block title"
+msgid "New section"
+msgstr ""
+
+#: build/blocks/section/block.json
+msgctxt "block description"
+msgid "Splits the form into pages, with Back and Next and a progress bar. Choose where the previous section goes when it ends."
+msgstr ""
+
+#: build/blocks/textarea/block.json
+msgctxt "block title"
+msgid "Paragraph field"
+msgstr ""
+
+#: build/blocks/textarea/block.json
+msgctxt "block description"
+msgid "A multi-line text field."
+msgstr ""

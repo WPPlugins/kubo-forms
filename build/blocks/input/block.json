@@ -1,0 +1,72 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "kubo-forms/input",
+  "version": "0.10.3",
+  "title": "Text field",
+  "category": "kubo-forms",
+  "icon": "edit",
+  "description": "A one-line field: text, email, phone, number, URL or date.",
+  "textdomain": "kubo-forms",
+  "attributes": {
+    "validation": {
+      "type": "object",
+      "default": {}
+    },
+    "label": {
+      "type": "string",
+      "default": ""
+    },
+    "fieldName": {
+      "type": "string",
+      "default": ""
+    },
+    "required": {
+      "type": "boolean",
+      "default": false
+    },
+    "help": {
+      "type": "string",
+      "default": ""
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "text",
+        "email",
+        "tel",
+        "number",
+        "url",
+        "date"
+      ],
+      "default": "text"
+    },
+    "placeholder": {
+      "type": "string",
+      "default": ""
+    },
+    "autocomplete": {
+      "type": "string",
+      "default": ""
+    },
+    "conditions": {
+      "type": "object",
+      "default": {
+        "match": "all",
+        "rules": []
+      }
+    },
+    "quiz": {
+      "type": "object",
+      "default": {}
+    }
+  },
+  "supports": {
+    "html": false,
+    "reusable": false,
+    "lock": true
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php",
+  "style": "kubo-forms"
+}

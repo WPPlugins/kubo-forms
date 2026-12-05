@@ -1,0 +1,36 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "kubo-forms/form",
+  "version": "0.10.3",
+  "title": "Kubo Form",
+  "category": "widgets",
+  "icon": "feedback",
+  "description": "Insert a form created in Kubo Forms.",
+  "keywords": [
+    "form",
+    "contact",
+    "kubo"
+  ],
+  "textdomain": "kubo-forms",
+  "attributes": {
+    "formId": {
+      "type": "integer",
+      "default": 0
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "spacing": {
+      "margin": true,
+      "padding": true
+    }
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php",
+  "style": "kubo-forms"
+}

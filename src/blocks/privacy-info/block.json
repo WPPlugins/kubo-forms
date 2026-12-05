@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kubo-forms/privacy-info",
+	"version": "0.10.3",
+	"title": "Basic data protection information",
+	"category": "kubo-forms",
+	"icon": "shield",
+	"description": "The first layer of data protection information: who is responsible, why, on what basis, who receives the data and the person's rights, with a link to your privacy policy. Put it next to the button.",
+	"textdomain": "kubo-forms",
+	"attributes": {
+		"controller": { "type": "string", "default": "" },
+		"purpose": { "type": "string", "default": "" },
+		"legalBasis": { "type": "string", "default": "" },
+		"recipients": { "type": "string", "default": "" },
+		"rights": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"html": false,
+		"reusable": false,
+		"lock": true,
+		"multiple": false
+	},
+	"editorScript": "file:./index.js",
+	"render": "file:./render.php",
+	"style": "kubo-forms"
+}

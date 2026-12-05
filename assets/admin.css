@@ -1,0 +1,223 @@
+/*
+ * Las pantallas de Kubo Forms en wp-admin, con el aspecto de las de Kubo Mail (el mismo titular): todo bajo
+ * `.kf-app`, para no tocar el resto del admin; negro de la marca, grises de pizarra, tarjetas blancas sobre el
+ * gris de WordPress, títulos pequeños en mayúsculas y cifras grandes. Sin fuentes de fuera (darían la IP de cada
+ * administrador a un tercero): Inter si el sistema la tiene.
+ */
+.kf-app {
+	--kf-marca: #0f172a;
+	--kf-marca-hover: #1e293b;
+	--kf-texto: #0f172a;
+	--kf-suave: #475569;
+	--kf-tenue: #64748b;
+	--kf-borde: #e2e8f0;
+	--kf-borde-fuerte: #cbd5e1;
+	--kf-fondo: #f8fafc;
+	--kf-fondo-hover: #f1f5f9;
+	--kf-exito: #15803d;
+	--kf-exito-fondo: #f0fdf4;
+	--kf-aviso: #b45309;
+	--kf-aviso-fondo: #fffbeb;
+	--kf-peligro: #b91c1c;
+	--kf-radio: 12px;
+	font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	color: var(--kf-texto);
+	-webkit-font-smoothing: antialiased;
+}
+.wrap.kf-app { max-width: 1180px; margin-right: 20px; }
+.kf-app--lista { max-width: 1180px; margin: 0 20px 0 2px; }
+/*
+ * La lista de formularios es una pantalla de WordPress y no tiene un gancho al final del contenido: «Más de Kubo»
+ * sale en `admin_footer`, fuera de #wpcontent, y se coloca a mano en su columna (los márgenes de #wpcontent: menú
+ * abierto, plegado y móvil) y por encima del pie de WordPress, que va en absoluto al fondo.
+ */
+.kf-app--pie { max-width: 1180px; margin: 0 20px 70px 180px; }
+.folded .kf-app--pie { margin-left: 56px; }
+@media screen and (max-width: 960px) { .auto-fold .kf-app--pie { margin-left: 56px; } }
+@media screen and (max-width: 782px) { .auto-fold .kf-app--pie, .kf-app--pie { margin-left: 10px; margin-right: 10px; } }
+.rtl .kf-app--pie { margin-left: 20px; margin-right: 180px; }
+/* El título de WordPress de esa pantalla, como los de las otras dos; y su «Añadir» ya está en la cabecera. */
+.post-type-kubo_form.edit-php .wrap .wp-heading-inline { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 22px; font-weight: 650; letter-spacing: -0.02em; color: #0f172a; }
+.post-type-kubo_form.edit-php .wrap .page-title-action { display: none; }
+.kf-app * { box-sizing: border-box; }
+.kf-app p { font-size: 13px; line-height: 1.55; }
+.kf-app a:focus-visible, .kf-app button:focus-visible { outline: 2px solid var(--kf-marca); outline-offset: 2px; border-radius: 6px; box-shadow: none; }
+
+/* ── Cabecera y pestañas ─────────────────────────────────────────────── */
+
+.kf-cabecera { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 16px; margin: 18px 0 14px; }
+.kf-marca { display: flex; align-items: center; gap: 10px; }
+.kf-cubo { width: 26px; height: 26px; flex: none; display: inline-block; background: var(--kf-marca, #0f172a); -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 263 265'><path fill-rule='evenodd' d='M127.5 0.9A9 9 0 0 1 135.5 0.9L234.7 50.5A9 9 0 0 1 235.1 66.4L135.9 121.6A9 9 0 0 1 127.1 121.6L27.9 66.4A9 9 0 0 1 28.3 50.5ZM249.6 85.8A9 9 0 0 1 263 93.7L263 205.3A9 9 0 0 1 258 213.3L156.5 264.1A9 9 0 0 1 143.5 256L143.5 150.1A9 9 0 0 1 148.1 142.2ZM0 93.7A9 9 0 0 1 13.4 85.8L114.9 142.2A9 9 0 0 1 119.5 150.1L119.5 256A9 9 0 0 1 106.5 264.1L5 213.3A9 9 0 0 1 0 205.3Z'/></svg>") center / contain no-repeat; mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 263 265'><path fill-rule='evenodd' d='M127.5 0.9A9 9 0 0 1 135.5 0.9L234.7 50.5A9 9 0 0 1 235.1 66.4L135.9 121.6A9 9 0 0 1 127.1 121.6L27.9 66.4A9 9 0 0 1 28.3 50.5ZM249.6 85.8A9 9 0 0 1 263 93.7L263 205.3A9 9 0 0 1 258 213.3L156.5 264.1A9 9 0 0 1 143.5 256L143.5 150.1A9 9 0 0 1 148.1 142.2ZM0 93.7A9 9 0 0 1 13.4 85.8L114.9 142.2A9 9 0 0 1 119.5 150.1L119.5 256A9 9 0 0 1 106.5 264.1L5 213.3A9 9 0 0 1 0 205.3Z'/></svg>") center / contain no-repeat; }
+.kf-cubo--pequeno { width: 18px; height: 18px; }
+.kf-nombre { font-size: 18px; font-weight: 700; letter-spacing: -0.02em; line-height: 1; color: var(--kf-marca); }
+.kf-nombre span { margin-left: 5px; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; vertical-align: 2px; }
+.kf-version { padding: 3px 8px; border-radius: 999px; background: #e2e8f0; color: var(--kf-suave); font-size: 11px; font-weight: 500; }
+
+.kf-pestanas { display: flex; gap: 2px; margin: 0 0 22px; border-bottom: 1px solid var(--kf-borde); overflow-x: auto; scrollbar-width: none; }
+.kf-pestanas::-webkit-scrollbar { display: none; }
+.kf-app .kf-pestanas a {
+	position: relative; display: inline-flex; align-items: center; gap: 6px; flex: none; padding: 10px 12px;
+	font-size: 13px; font-weight: 500; color: var(--kf-tenue); text-decoration: none; border-radius: 6px 6px 0 0;
+}
+.kf-app .kf-pestanas a:hover { color: var(--kf-texto); background: var(--kf-fondo-hover); }
+.kf-app .kf-pestanas a.is-active { color: var(--kf-texto); }
+.kf-app .kf-pestanas a.is-active::after { content: ""; position: absolute; left: 8px; right: 8px; bottom: -1px; height: 2px; border-radius: 2px; background: var(--kf-marca); }
+.kf-contador { display: inline-flex; align-items: center; justify-content: center; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 999px; background: var(--kf-peligro); color: #fff; font-size: 11px; font-weight: 600; }
+
+.kf-app .kf-titulo { margin: 0; padding: 0; font-size: 22px; font-weight: 650; letter-spacing: -0.02em; line-height: 1.3; color: var(--kf-texto); }
+.kf-app .kf-descripcion { margin: 4px 0 18px; max-width: 720px; font-size: 14px; color: var(--kf-suave); }
+.kf-app .wp-header-end { display: none; }
+.kf-volver { margin: 0 0 6px; }
+.kf-app .kf-volver a { color: var(--kf-suave); text-decoration: none; font-size: 13px; }
+
+/* ── Botones, tarjetas y cifras ──────────────────────────────────────── */
+
+.kf-app .kf-boton {
+	display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 34px; padding: 6px 13px;
+	border-radius: 8px; border: 1px solid var(--kf-borde-fuerte); background: #fff; color: var(--kf-texto);
+	font: inherit; font-size: 13px; font-weight: 500; line-height: 1.3; text-decoration: none; cursor: pointer; white-space: nowrap;
+}
+.kf-app .kf-boton--primario { background: var(--kf-marca); border-color: var(--kf-marca); color: #fff; }
+.kf-app .kf-boton--primario:hover, .kf-app .kf-boton--primario:focus { background: var(--kf-marca-hover); border-color: var(--kf-marca-hover); color: #fff; }
+
+.kf-tarjeta { background: #fff; border: 1px solid var(--kf-borde); border-radius: var(--kf-radio); padding: 20px 22px; margin: 0 0 16px; min-width: 0; }
+.kf-app .kf-seccion { margin: 0 0 10px; padding: 0; font-size: 11px; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; color: var(--kf-tenue); line-height: 1.5; }
+.kf-app .kf-campo-etiqueta { display: block; margin: 0 0 6px; font-size: 12.5px; font-weight: 600; }
+.kf-app .kf-ajustes input[type="text"] { width: 100%; max-width: 520px; min-height: 38px; border: 1px solid var(--kf-borde-fuerte); border-radius: 8px; padding: 7px 11px; }
+.kf-app .kf-tarjeta .description { color: var(--kf-tenue); font-size: 12.5px; }
+
+.kf-cifras { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 0 0 16px; }
+.kf-cifra { margin: 0; padding: 16px 18px; }
+.kf-app .kf-etiqueta { margin: 0; font-size: 11px; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; color: var(--kf-tenue); }
+.kf-app .kf-numero { margin: 6px 0 2px; font-size: 28px; font-weight: 650; letter-spacing: -0.02em; line-height: 1.1; }
+.kf-app .kf-nota { margin: 0; font-size: 12px; color: var(--kf-tenue); }
+.kf-cifra--aviso { border-color: #fde68a; background: var(--kf-aviso-fondo); }
+.kf-cifra--aviso .kf-numero { color: var(--kf-aviso); }
+@media (max-width: 960px) { .kf-cifras { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* La lista de envíos (WP_List_Table) dentro de una tarjeta. */
+.kf-tarjeta--tabla { padding: 14px 18px 18px; }
+.kf-tarjeta--tabla .wp-list-table { border-color: var(--kf-borde); box-shadow: none; }
+.kf-tarjeta--tabla .wp-list-table thead th, .kf-tarjeta--tabla .wp-list-table tfoot th { font-weight: 600; color: var(--kf-suave); }
+.kf-tarjeta--tabla .subsubsub { margin-top: 0; }
+.kf-app .kf-ajustes .submit, .kf-app .kf-ajustes > .button { margin: 4px 0 24px; }
+
+/* ── Más de Kubo ─────────────────────────────────────────────────────── */
+
+.kf-familia { margin: 28px 0 10px; padding: 20px 22px; border: 1px solid var(--kf-borde); border-radius: var(--kf-radio); background: linear-gradient( 180deg, #fff, var(--kf-fondo) ); }
+.kf-familia-cabeza { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; margin-bottom: 14px; }
+.kf-app .kf-familia-cabeza .kf-seccion { margin: 0; }
+.kf-app .kf-familia-cabeza p { margin: 0; color: var(--kf-tenue); font-size: 12.5px; }
+.kf-familia-lista { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.kf-producto { display: flex; flex-direction: column; gap: 6px; padding: 16px; background: #fff; border: 1px solid var(--kf-borde); border-radius: 10px; }
+.kf-producto-nombre { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 650; }
+.kf-app .kf-producto p { margin: 0; flex: 1; color: var(--kf-suave); }
+.kf-app .kf-enlace { align-self: flex-start; font-size: 13px; font-weight: 600; color: var(--kf-marca); text-decoration: none; }
+.kf-app .kf-enlace:hover { text-decoration: underline; }
+.kf-estado { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 500; }
+.kf-estado--ok { background: var(--kf-exito-fondo); color: var(--kf-exito); }
+.kf-estado--ok::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #22c55e; }
+@media (max-width: 960px) { .kf-familia-lista { grid-template-columns: 1fr; } }
+
+/* ── La tarjeta de la cuenta de Kubo Forms (0.2.0) ───────────────────── */
+
+.kf-estado--aviso { background: var(--kf-aviso-fondo); color: var(--kf-aviso); }
+.kf-estado--aviso::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #f59e0b; }
+.kf-estado--error { background: #fef2f2; color: var(--kf-peligro); }
+.kf-estado--error::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #ef4444; }
+.kf-app .kf-barra { height: 6px; max-width: 360px; margin: -6px 0 12px; overflow: hidden; border-radius: 999px; background: var(--kf-borde); }
+.kf-barra-uso { display: block; height: 100%; border-radius: 999px; background: var(--kf-marca); }
+.kf-barra-uso--aviso { background: #f59e0b; }
+.kf-estado--neutro { background: var(--kf-fondo-hover); color: var(--kf-suave); }
+.kf-app .kf-boton--peligro { color: var(--kf-peligro); }
+.kf-app .kf-cuenta input[type="email"] { width: 100%; max-width: 360px; min-height: 38px; border: 1px solid var(--kf-borde-fuerte); border-radius: 8px; padding: 7px 11px; }
+.kf-app .kf-cuenta form { margin: 0 0 14px; }
+.kf-app .kf-cuenta h3.kf-campo-etiqueta { margin-top: 18px; }
+.kf-app .kf-cuenta .notice.inline { margin: 0 0 14px; }
+.kf-cuenta-lista { margin: 0 0 10px; padding: 0; list-style: none; }
+.kf-cuenta-lista li { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 6px; word-break: break-all; }
+.kf-cuenta-fila { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+
+/* ── El detalle de un envío y los estados (de la 2c) ─────────────────── */
+
+.kubo-forms-admin .kubo-forms-badge { display: inline-block; margin-left: .25rem; padding: 0 .5rem; border-radius: 10px; background: #0f172a; color: #fff; font-size: 11px; font-weight: 600; line-height: 18px; vertical-align: middle; }
+.kubo-forms-admin .kubo-forms-excerpt { margin: .25rem 0 0; color: #50575e; }
+.kubo-forms-admin .column-form { width: 18%; }
+.kubo-forms-admin .column-delivery { width: 14%; }
+.kubo-forms-admin .column-date { width: 16%; }
+
+.kubo-forms-delivery { display: inline-block; padding: 0 .5rem; border-radius: 3px; font-size: 12px; line-height: 20px; border: 1px solid currentColor; }
+.kubo-forms-delivery--sent { color: #00701a; }
+.kubo-forms-delivery--failed { color: #b32d2e; }
+.kubo-forms-delivery--skipped { color: #50575e; }
+
+.kubo-forms-meta { color: #50575e; margin-top: 0; }
+.kubo-forms-detail { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 20px; align-items: start; margin-top: 1rem; }
+.kubo-forms-values th { width: 30%; font-weight: 600; vertical-align: top; }
+.kubo-forms-values td { word-break: break-word; }
+.kubo-forms-empty, .kubo-forms-muted { color: #646970; }
+.kubo-forms-box { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 4px 18px; margin-bottom: 16px; }
+.kubo-forms-box h2 { font-size: 14px; margin: 12px 0 8px; }
+.kubo-forms-box p { word-break: break-word; }
+
+@media (max-width: 960px) {
+	.kubo-forms-detail { grid-template-columns: 1fr; }
+}
+
+/* ── Inicio (0.9.0) ──────────────────────────────────────────────────── */
+
+.kf-cifras--tres { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 600px) { .kf-cifras--tres { grid-template-columns: 1fr; gap: 10px; } }
+.kf-inicio-rejilla { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 16px; align-items: start; margin: 0 0 16px; }
+.kf-inicio-rejilla > .kf-tarjeta { margin: 0; }
+.kf-inicio-rejilla > .kf-tarjeta:only-child { grid-column: 1 / -1; }
+@media (max-width: 960px) { .kf-inicio-rejilla { grid-template-columns: 1fr; } }
+.kf-app .kf-pie-tarjeta { margin: 14px 0 0; }
+.kf-app .kf-vacio { margin: 0; color: var(--kf-suave); }
+.kf-app .kf-inicio-email { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; word-break: break-all; }
+.kf-app .kf-inicio-cuenta h3.kf-campo-etiqueta { margin-top: 16px; }
+
+.kf-tabla { width: 100%; border-collapse: collapse; font-size: 13px; }
+.kf-tabla th { padding: 0 10px 8px 0; font-size: 12px; font-weight: 600; color: var(--kf-tenue); text-align: left; border-bottom: 1px solid var(--kf-borde); }
+.kf-tabla td { padding: 10px 10px 10px 0; border-bottom: 1px solid var(--kf-borde); vertical-align: middle; }
+.kf-tabla tr:last-child td { border-bottom: 0; }
+.kf-tabla td:first-child { font-weight: 600; word-break: break-word; }
+.kf-tabla td:nth-child(2) { color: var(--kf-suave); white-space: nowrap; }
+.kf-app .kf-tabla a { color: var(--kf-texto); text-decoration: none; }
+.kf-app .kf-tabla a:hover { text-decoration: underline; }
+.kf-estado--nuevo { background: var(--kf-marca); color: #fff; }
+@media (max-width: 600px) {
+	.kf-tabla thead { display: none; }
+	.kf-tabla tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; padding: 10px 0; border-bottom: 1px solid var(--kf-borde); }
+	.kf-tabla tr:last-child { border-bottom: 0; }
+	.kf-tabla td { padding: 0; border: 0; }
+	.kf-tabla td:nth-child(2) { grid-row: 2; font-size: 12px; white-space: normal; }
+	.kf-tabla td:nth-child(3) { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
+}
+
+/* «Qué incluye Pro»: Gratis frente a Pro, sin precios. */
+.kf-pro-cabeza { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; margin: 0 0 10px; }
+.kf-app .kf-pro-cabeza .kf-seccion { margin: 0; }
+.kf-app .kf-pro-entrada { margin: 0 0 14px; max-width: 760px; font-size: 14px; color: var(--kf-suave); }
+.kf-app .kf-pro-entrada strong { color: var(--kf-texto); font-weight: 650; }
+.kf-comparativa-marco { max-width: 760px; overflow-x: auto; }
+.kf-comparativa { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 13px; }
+.kf-comparativa th, .kf-comparativa td { padding: 11px 12px; border-bottom: 1px solid var(--kf-borde); text-align: left; vertical-align: top; }
+.kf-comparativa thead th { padding-top: 9px; font-size: 12px; font-weight: 650; letter-spacing: 0.06em; text-transform: uppercase; color: var(--kf-suave); }
+.kf-comparativa thead td { border-bottom-color: var(--kf-borde); }
+.kf-comparativa tbody th { width: 56%; font-weight: 500; color: var(--kf-texto); }
+.kf-comparativa tbody tr:last-child th, .kf-comparativa tbody tr:last-child td { border-bottom: 0; }
+.kf-comparativa td { width: 22%; font-weight: 600; font-variant-numeric: tabular-nums; }
+.kf-comparativa .kf-comparativa-pro { background: var(--kf-fondo); }
+.kf-comparativa thead .kf-comparativa-pro { color: var(--kf-texto); border-radius: 10px 10px 0 0; }
+.kf-comparativa tbody tr:last-child .kf-comparativa-pro { border-radius: 0 0 10px 10px; }
+.kf-app .kf-comparativa .kf-nota { display: block; margin-top: 2px; font-weight: 400; }
+.kf-si { color: var(--kf-exito); font-size: 15px; font-weight: 700; }
+.kf-no { color: var(--kf-tenue); }
+.kf-app .kf-pro-tienes { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+@media (max-width: 600px) {
+	.kf-comparativa th, .kf-comparativa td { padding: 10px 6px; }
+	.kf-comparativa tbody th { width: 50%; padding-left: 0; }
+	.kf-comparativa td { width: 25%; }
+}
+.kf-app .kf-pro-nota { margin: 14px 0 0; max-width: 760px; }

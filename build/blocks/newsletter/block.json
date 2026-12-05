@@ -1,0 +1,45 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "kubo-forms/newsletter",
+  "version": "0.10.3",
+  "title": "Newsletter checkbox",
+  "category": "kubo-forms",
+  "icon": "email-alt",
+  "description": "A separate checkbox to subscribe to your newsletter. Never pre-ticked and never required. With Kubo Mail connected, whoever ticks it joins your list.",
+  "textdomain": "kubo-forms",
+  "attributes": {
+    "label": {
+      "type": "string",
+      "default": ""
+    },
+    "fieldName": {
+      "type": "string",
+      "default": "newsletter"
+    },
+    "help": {
+      "type": "string",
+      "default": ""
+    },
+    "kuboMailList": {
+      "type": "string",
+      "default": ""
+    },
+    "conditions": {
+      "type": "object",
+      "default": {
+        "match": "all",
+        "rules": []
+      }
+    }
+  },
+  "supports": {
+    "html": false,
+    "reusable": false,
+    "lock": true,
+    "multiple": false
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php",
+  "style": "kubo-forms"
+}

@@ -1,0 +1,37 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kubo-forms/section",
+	"version": "0.10.3",
+	"title": "New section",
+	"category": "kubo-forms",
+	"icon": "editor-insertmore",
+	"description": "Splits the form into pages, with Back and Next and a progress bar. Choose where the previous section goes when it ends.",
+	"textdomain": "kubo-forms",
+	"attributes": {
+		"sectionId": {
+			"type": "string",
+			"default": ""
+		},
+		"title": {
+			"type": "string",
+			"default": ""
+		},
+		"description": {
+			"type": "string",
+			"default": ""
+		},
+		"goTo": {
+			"type": "string",
+			"default": "next"
+		}
+	},
+	"supports": {
+		"html": false,
+		"reusable": false,
+		"lock": true
+	},
+	"editorScript": "file:./index.js",
+	"render": "file:./render.php",
+	"style": "kubo-forms"
+}
